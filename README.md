@@ -81,3 +81,10 @@ g++ -std=c++17 -Wall -Wextra src/*.cpp -o checkers
 
 # Run the game
 ./checkers
+```
+---
+
+## Author
+* **Alex Cadevall** — [GitHub](https://github.com/alexcade)
+
+*Developed as part of the Object-Oriented Programming & Methodology coursework in the Computer Engineering degree at Universitat Autònoma de Barcelona (UAB).*
