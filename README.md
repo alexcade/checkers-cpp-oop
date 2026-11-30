@@ -2,7 +2,8 @@
 
 Implementación completa del juego de las **Damas** en C++ con interfaz gráfica en **SDL2**, desarrollada originalmente para la asignatura de *Metodología de la Programación* (1.º de carrera).
 
-![Gameplay](1. Resources/screenshots/gameplay.png)
+<img width="766" height="889" alt="gameplay" src="https://github.com/user-attachments/assets/616c6f47-c53d-418c-b288-d2d483b34a3e" />
+
 
 ## Características principales
 
