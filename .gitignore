@@ -1,0 +1,33 @@
+# Build artifacts
+*.o
+*.obj
+*.pch
+*.ilk
+*.pdb
+*.idb
+*.tlog
+*.log
+*.recipe
+*.lastbuildstate
+unsuccessfulbuild
+*.exe
+*.out
+*.app
+
+# Visual Studio
+.vs/
+x64/
+Debug/
+Release/
+*.suo
+*.user
+*.sln.docstates
+*.opendb
+*.db
+*.db-wal
+*.db-shm
+*.ipch
+*.vsidx
+DocumentLayout.json
+DocumentLayout.*
+SemanticSymbols.*
